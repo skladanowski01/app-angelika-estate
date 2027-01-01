@@ -1,26 +1,47 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Paleta Quiet Luxury */
+  --color-obsidian: #0E1110;       /* Główne ciemne tło */
+  --color-obsidian-soft: #161B19;  /* Karty i powierzchnie */
+  --color-chartreuse: #CFD661;     /* Akcent klientki (CTA, linie SVG, focus) */
+  --color-chartreuse-hover: #DCE374;
+  --color-linen: #F6F5F0;          /* Główny tekst (wysoki kontrast) */
+  --color-stone: #A1A7A4;          /* Tekst pomocniczy (kontrast > 7:1) */
+  --color-hairline: #262E2B;       /* Linie architektoniczne 1px */
+
+  /* Typografia — podepniemy w Kroku 2 przez next/font */
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    background-color: var(--color-obsidian);
+    color: var(--color-linen);
+    scroll-behavior: auto; /* Scroll przejmie Lenis */
+  }
+
+  body {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  /* WCAG 2.2 AA: widoczny focus dla nawigacji klawiaturą */
+  :focus-visible {
+    outline: 2px solid var(--color-chartreuse);
+    outline-offset: 4px;
+    border-radius: 2px;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* WCAG 2.2 AA: wsparcie dla prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

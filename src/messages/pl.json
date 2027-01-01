@@ -1,0 +1,227 @@
+{
+  "nav": {
+    "skipToContent": "Przejdź do treści głównej",
+    "services": "Usługi",
+    "catering": "Catering",
+    "standards": "Standardy",
+    "about": "O mnie",
+    "contact": "Kontakt",
+    "cta": "Zapytanie",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu"
+  },
+  "hero": {
+    "locations": "Polska · Francja · Monako",
+    "eyebrow": "Zarządzanie Rezydencjami · Housekeeping · Prywatny Catering",
+    "title": "Sztuka porządku dla wyjątkowych przestrzeni",
+    "subtitle": "Kompleksowa opieka nad rezydencjami, standardy hotelowe, organizacja przestrzeni oraz prywatny catering i obsługa przyjęć dla klientów HNWI, hoteli i firm.",
+    "primaryCta": "Poproś o ofertę",
+    "secondaryCta": "Zobacz standardy (NDA)"
+  },
+  "rooms": {
+    "private-estates": {
+      "index": "01",
+      "levelLabel": "POZIOM 00 · HOL I SALON",
+      "title": "Rezydencje i House Management",
+      "summary": "Stała lub jednorazowa opieka nad prywatnymi domami i apartamentami z pełną dyskrecją (NDA)."
+    },
+    "luxury-hospitality": {
+      "index": "02",
+      "levelLabel": "POZIOM 01 · APARTAMENT I GARDEROBA",
+      "title": "Hospitality, Pranie i Garderoba",
+      "summary": "Standardy hotelowe (doświadczenie H15 Marriott), przygotowanie Airbnb/Booking, pielęgnacja tkanin i układanie garderób."
+    },
+    "private-catering": {
+      "index": "03",
+      "levelLabel": "POZIOM 01 · JADALNIA I TARAS",
+      "title": "Prywatny Catering i Obsługa Przyjęć",
+      "summary": "Kompleksowa oprawa prywatnych kolacji i spotkań w rezydencjach: aranżacja stołu, koordynacja cateringu, serwis gości oraz perfekcyjny porządek po wydarzeniu."
+    },
+    "post-construction": {
+      "index": "04",
+      "levelLabel": "POZIOM -1 · STREFY TECHNICZNE I GARAŻ",
+      "title": "Pobudowlane i Detailing Aut",
+      "summary": "Głębokie czyszczenie po remontach, dezynfekcja parowa Kärcher, pielęgnacja drewna, przeszkleń oraz wnętrz samochodów."
+    },
+    "bespoke-concierge": {
+      "index": "05",
+      "levelLabel": "GABINET · SERWIS DEDYKOWANY",
+      "title": "Bespoke Concierge i Zespół",
+      "summary": "Personal & care assistant, zarządzanie personelem domowym, zakupy produktów dedykowanych. Faktura VAT oraz płatność terminalem."
+    }
+  },
+    "footer": {
+    "tagline": "Zarządzanie rezydencjami, luksusowy housekeeping i prywatny catering. Polska · Francja · Monako.",
+    "nda": "Pełna dyskrecja (NDA) · Faktura VAT · Płatność terminalem",
+    "navigation": "Nawigacja",
+    "directContact": "Bezpośredni kontakt",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "craftedBy": "Architektura & Realizacja"
+  },
+  "contact": {
+    "eyebrow": "Prywatna Konsultacja · NDA",
+    "title": "Poproś o indywidualną wycenę",
+    "subtitle": "Opisz krótko swoją rezydencję, wydarzenie cateringowe lub projekt. Odpowiadam w ciągu 24 godzin z zachowaniem pełnej poufności.",
+    "serviceLabel": "Zakres usług (możesz wybrać kilka)",
+    "services": {
+      "estates": "Rezydencje & House Management",
+      "hospitality": "Hospitality, Pranie & Garderoba",
+      "catering": "Prywatny Catering & Obsługa Przyjęć",
+      "postConstruction": "Pobudowlane & Detailing Aut",
+      "concierge": "Bespoke Concierge & Zespół"
+    },
+    "locationLabel": "Lokalizacja",
+    "locations": {
+      "pl": "Polska",
+      "fr": "Francja",
+      "mc": "Monako"
+    },
+    "nameLabel": "Imię i nazwisko / Firma",
+    "emailLabel": "Adres e-mail",
+    "detailsLabel": "Szczegóły zlecenia (np. metraż, termin, liczba gości przy cateringu)",
+    "submit": "Wyślij poufne zapytanie",
+    "submitting": "Wysyłanie...",
+    "successMessage": "Dziękuję. Twoje zapytanie zostało przyjęte — skontaktuję się w ciągu 24 godzin."
+  },
+    "servicesPage": {
+    "eyebrow": "Zakres Usług · Polska · Francja · Monako",
+    "title": "Architektura usług dla rezydencji i wydarzeń",
+    "subtitle": "Współpraca jednorazowa lub długoterminowa dla klientów HNWI, hoteli, apartamentów oraz firm. Pełna dyskrecja (NDA), faktura VAT i płatność terminalem.",
+    "inquireCta": "Zapytaj o ten pakiet",
+    "featuredBadge": "Wyróżniona usługa · Eventy & Rezydencje",
+    "items": {
+      "estates": {
+        "index": "01",
+        "anchor": "estates",
+        "title": "Rezydencje i House Management",
+        "lead": "Stała opieka nad prywatnymi domami, willami i apartamentami — z pełną odpowiedzialnością za standard i dyskrecję.",
+        "points": [
+          "Zarządzanie codziennym funkcjonowaniem domu i harmonogramem porządków",
+          "Głębokie sprzątanie, decluttering i ergonomiczna organizacja przestrzeni",
+          "Koordynacja przeglądów technicznych, serwisu sprzętów i dostawców"
+        ]
+      },
+      "hospitality": {
+        "index": "02",
+        "anchor": "hospitality",
+        "title": "Hospitality, Pranie i Garderoba",
+        "lead": "Pięciogwiazdkowe procedury hotelowe (doświadczenie H15 Marriott Luxury Collection) przeniesione do prywatnych apartamentów i obiektów Airbnb/Booking.",
+        "points": [
+          "Przygotowanie apartamentów między rezerwacjami (Nicea, Monako, Polska)",
+          "Pranie, prasowanie, pielęgnacja delikatnych tkanin, pościeli i ręczników",
+          "Profesjonalne układanie garderób, szaf oraz stref przechowywania"
+        ]
+      },
+      "catering": {
+        "index": "03",
+        "anchor": "catering",
+        "title": "Prywatny Catering i Obsługa Przyjęć",
+        "lead": "Kompleksowa oprawa prywatnych kolacji, koktajli i kameralnych wydarzeń w willach oraz rezydencjach — od przygotowania stołu po idealny porządek po wyjściu gości.",
+        "points": [
+          "Koordynacja cateringu, aranżacja stołu i przygotowanie jadalni lub tarasu",
+          "Dyskretny serwis gości podczas kolacji i spotkań biznesowych lub rodzinnych",
+          "Natychmiastowe przywrócenie rezydencji do perfekcyjnego stanu po wydarzeniu"
+        ]
+      },
+      "postConstruction": {
+        "index": "04",
+        "anchor": "post-construction",
+        "title": "Sprzątanie Pobudowlane i Detailing Aut",
+        "lead": "Specjalistyczne przygotowanie nieruchomości do odbioru po remontach oraz dbałość o pojazdy i strefy techniczne.",
+        "points": [
+          "Usuwanie pyłu budowlanego, mycie przeszkleń i konserwacja powierzchni drewnianych",
+          "Dezynfekcja i czyszczenie parowe profesjonalnym sprzętem Kärcher",
+          "Detailing wnętrz samochodów, porządkowanie garaży i pomieszczeń gospodarczych"
+        ]
+      },
+      "concierge": {
+        "index": "05",
+        "anchor": "concierge",
+        "title": "Bespoke Concierge i Zarządzanie Personelem",
+        "lead": "Elastyczne wsparcie osobiste i organizacyjne dopasowane do rytmu życia właścicieli rezydencji.",
+        "points": [
+          "Usługi Personal Assistant oraz Care Assistant",
+          "Rekrutacja, szkolenie i zarządzanie personelem domowym",
+          "Dobór i dostawa dedykowanych, profesjonalnych produktów czyszczących"
+        ]
+      }
+    }
+  },
+    "standardsPage": {
+    "eyebrow": "Standardy Higieny · Sprzęt · Dyskrecja",
+    "title": "Precyzja oparta na procedurach pięciogwiazdkowych",
+    "subtitle": "Każda rezydencja, apartament i wydarzenie cateringowe przechodzi ten sam rygorystyczny standard kontroli — od dezynfekcji parowej po pełną poufność (NDA).",
+    "sliderTitle": "Efekt przed i po realizacji",
+    "sliderSubtitle": "Przesuń suwak, aby porównać stan wyjściowy ze standardem odbioru. Sekcja gotowa pod autentyczne zdjęcia z realizacji.",
+    "beforeLabel": "Przed",
+    "afterLabel": "Po",
+    "sliderAria": "Porównanie przed i po realizacji",
+    "pillars": {
+      "hospitality": {
+        "index": "01",
+        "title": "Protokół Hotelowy (H15 Marriott)",
+        "description": "Procedury wypracowane w luksusowym hotelarstwie: perfekcyjne przygotowanie pościeli, detale tekstylne, kontrola oświetlenia i zapachu przed przyjazdem gości."
+      },
+      "karcher": {
+        "index": "02",
+        "title": "Dezynfekcja Parowa Kärcher",
+        "description": "Głębokie czyszczenie materacy, tapicerki, fug i przeszkleń parą pod wysokim ciśnieniem — bezpieczne dla alergików, dzieci oraz szlachetnego drewna."
+      },
+      "nda": {
+        "index": "03",
+        "title": "Dyskrecja (NDA) i Rozliczenia",
+        "description": "Praca z zachowaniem pełnej poufności dla klientów HNWI, bezpieczne zarządzanie kluczami, faktura VAT oraz wygodna płatność terminalem na miejscu."
+      }
+    },
+    "ctaTitle": "Chcesz poznać pełną checklistę odbioru dla swojej nieruchomości?",
+    "ctaButton": "Umów poufną konsultację"
+  },
+    "aboutPage": {
+    "eyebrow": "O Mnie · Doświadczenie Międzynarodowe",
+    "title": "Ponad dekada standardów w rezydencjach i hotelach Europy",
+    "subtitle": "Łączę dyscyplinę pięciogwiazdkowego hotelarstwa z indywidualnym podejściem do prywatnych rezydencji, apartamentów wakacyjnych oraz obsługi przyjęć w Polsce, Francji i Monako.",
+    "timelineTitle": "Doświadczenie międzynarodowe",
+    "timeline": [
+      {
+        "period": "2026",
+        "role": "Housekeeping & Luxury Hospitality",
+        "place": "H15 Luxury Collection – Marriott · Kraków",
+        "description": "Utrzymywanie najwyższych standardów czystości, higieny i prezentacji wnętrz w prestiżowym hotelu klasy luxury."
+      },
+      {
+        "period": "2019–2026",
+        "role": "House Manager",
+        "place": "Polska · Londyn · Nicea",
+        "description": "Zarządzanie codziennym funkcjonowaniem prywatnych rezydencji, organizacja garderób, decluttering oraz koordynacja serwisu domowego."
+      },
+      {
+        "period": "2024–2025",
+        "role": "Hospitality & Housekeeping",
+        "place": "Le Pastoral · Nicea, Francja",
+        "description": "Wsparcie codziennych procedur hotelowych i dbałość o nienaganną prezentację przestrzeni dla międzynarodowych gości."
+      },
+      {
+        "period": "2014–2024",
+        "role": "Private Property & Holiday Rental Management",
+        "place": "Nicea · Sardynia · Londyn (Airbnb & Booking.com)",
+        "description": "Kompleksowe przygotowywanie apartamentów między rezerwacjami, pielęgnacja pościeli, detailing wnętrz aut oraz konserwacja drewna i przeszkleń."
+      },
+      {
+        "period": "2019–2024",
+        "role": "Post-Construction Deep Cleaning",
+        "place": "Londyn, Wielka Brytania",
+        "description": "Specjalistyczne czyszczenie pobudowlane i przygotowanie nieruchomości do odbioru po remontach i inwestycjach."
+      }
+    ],
+    "credentialsTitle": "Kwalifikacje i zaplecze operacyjne",
+    "credentials": [
+      { "label": "Języki", "value": "Polski · Angielski" },
+      { "label": "Mobilność", "value": "Prawo jazdy kat. A, B1, B" },
+      { "label": "Sprzęt", "value": "Profesjonalna technologia parowa Kärcher" },
+      { "label": "Rozliczenia", "value": "Faktura VAT · Płatność terminalem" },
+      { "label": "Poufność", "value": "Praca w standardzie NDA dla HNWI" }
+    ],
+    "ctaTitle": "Szukasz zaufanej osoby do opieki nad swoją rezydencją lub wydarzeniem?",
+    "ctaButton": "Przejdź do kontaktu"
+  }
+}

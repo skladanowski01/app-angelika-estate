@@ -1,0 +1,227 @@
+{
+  "nav": {
+    "skipToContent": "Skip to main content",
+    "services": "Services",
+    "catering": "Catering",
+    "standards": "Standards",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Inquiry",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "locations": "Poland · France · Monaco",
+    "eyebrow": "Estate Management · Luxury Housekeeping · Private Catering",
+    "title": "The art of order for exceptional spaces",
+    "subtitle": "Bespoke residence management, hotel-standard housekeeping, space organisation, and private catering for HNWI, luxury hospitality, and corporate clients.",
+    "primaryCta": "Request Private Offer",
+    "secondaryCta": "Our Standards (NDA)"
+  },
+  "rooms": {
+    "private-estates": {
+      "index": "01",
+      "levelLabel": "LEVEL 00 · RECEPTION & SALON",
+      "title": "Private Estates & House Management",
+      "summary": "Ongoing or one-off care for private villas and apartments backed by strict discretion (NDA)."
+    },
+    "luxury-hospitality": {
+      "index": "02",
+      "levelLabel": "LEVEL 01 · SUITE & WARDROBE",
+      "title": "Hospitality, Linen & Wardrobe Care",
+      "summary": "Five-star hotel standards (H15 Marriott background), Airbnb & Booking turnovers, garment care, and wardrobe architecture."
+    },
+    "private-catering": {
+      "index": "03",
+      "levelLabel": "LEVEL 01 · DINING & TERRACE",
+      "title": "Private Catering & Event Support",
+      "summary": "Seamless private dining and residence events: table styling, catering coordination, discreet guest service, and spotless post-event restoration."
+    },
+    "post-construction": {
+      "index": "04",
+      "levelLabel": "LEVEL -1 · TECHNICAL & GARAGE",
+      "title": "Post-Construction & Car Detailing",
+      "summary": "After-builders deep cleaning, Kärcher steam sanitisation, wood and glass maintenance, and vehicle interior detailing."
+    },
+    "bespoke-concierge": {
+      "index": "05",
+      "levelLabel": "STUDY · BESPOKE CONCIERGE",
+      "title": "Concierge & Staff Coordination",
+      "summary": "Personal & care assistant services, household staff management, and curated supplies. Invoicing and card terminal payments available."
+    }
+  },
+    "footer": {
+    "tagline": "Private estate management, luxury housekeeping, and bespoke catering. Poland · France · Monaco.",
+    "nda": "Strict Discretion (NDA) · Invoicing · Card Terminal Available",
+    "navigation": "Navigation",
+    "directContact": "Direct Contact",
+    "rights": "All rights reserved.",
+    "craftedBy": "Architecture & Craft"
+  },
+  "contact": {
+    "eyebrow": "Private Consultation · NDA",
+    "title": "Request a bespoke offer",
+    "subtitle": "Briefly describe your residence, catering event, or project. I respond within 24 hours under strict confidentiality.",
+    "serviceLabel": "Scope of services (select all that apply)",
+    "services": {
+      "estates": "Private Estates & House Management",
+      "hospitality": "Hospitality, Linen & Wardrobe",
+      "catering": "Private Catering & Event Support",
+      "postConstruction": "Post-Construction & Car Detailing",
+      "concierge": "Bespoke Concierge & Staff"
+    },
+    "locationLabel": "Location",
+    "locations": {
+      "pl": "Poland",
+      "fr": "France",
+      "mc": "Monaco"
+    },
+    "nameLabel": "Full Name / Company",
+    "emailLabel": "Email Address",
+    "detailsLabel": "Project details (e.g. property size, dates, guest count for catering)",
+    "submit": "Send confidential inquiry",
+    "submitting": "Sending...",
+    "successMessage": "Thank you. Your inquiry has been received — I will respond within 24 hours."
+  },
+    "servicesPage": {
+    "eyebrow": "Scope of Services · Poland · France · Monaco",
+    "title": "The architecture of service for estates and events",
+    "subtitle": "One-off or long-term partnerships for HNWI, luxury hotels, holiday rentals, and corporate clients. Strict NDA discretion, invoicing, and card terminal payments.",
+    "inquireCta": "Inquire about this service",
+    "featuredBadge": "Signature Service · Private Events",
+    "items": {
+      "estates": {
+        "index": "01",
+        "anchor": "estates",
+        "title": "Private Estates & House Management",
+        "lead": "Dedicated care for private residences, villas, and apartments — built on reliability, structure, and strict confidentiality.",
+        "points": [
+          "Daily household operations, scheduling, and property presentation",
+          "Deep cleaning, decluttering, and bespoke space organisation",
+          "Coordination of property maintenance, appliances, and external contractors"
+        ]
+      },
+      "hospitality": {
+        "index": "02",
+        "anchor": "hospitality",
+        "title": "Hospitality, Linen & Wardrobe Care",
+        "lead": "Five-star hotel procedures (H15 Marriott Luxury Collection background) applied to private homes and Airbnb/Booking portfolios.",
+        "points": [
+          "Guest-ready turnovers between bookings across Poland, France, and Monaco",
+          "Laundry, ironing, and meticulous care for fine linens and towels",
+          "Wardrobe architecture, cupboard organisation, and seasonal rotation"
+        ]
+      },
+      "catering": {
+        "index": "03",
+        "anchor": "catering",
+        "title": "Private Catering & Event Support",
+        "lead": "Seamless hosting for private dinners, villa gatherings, and executive receptions — from table styling to spotless post-event restoration.",
+        "points": [
+          "Catering coordination, dining room styling, and terrace preparation",
+          "Discreet guest service during private dinners and residence events",
+          "Complete, quiet restoration of the property immediately after the event"
+        ]
+      },
+      "postConstruction": {
+        "index": "04",
+        "anchor": "post-construction",
+        "title": "Post-Construction & Car Detailing",
+        "lead": "Specialist handover cleaning after renovations alongside vehicle and technical space maintenance.",
+        "points": [
+          "Construction dust extraction, glass cleaning, and wood surface maintenance",
+          "Deep steam sanitisation using professional Kärcher equipment",
+          "Car interior detailing, garage organisation, and utility room care"
+        ]
+      },
+      "concierge": {
+        "index": "05",
+        "anchor": "concierge",
+        "title": "Bespoke Concierge & Staff Coordination",
+        "lead": "Tailored personal and operational assistance aligned with the pace of international residence owners.",
+        "points": [
+          "Personal Assistant and Care Assistant support",
+          "Household staff coordination and quality control",
+          "Curated supply of dedicated, professional-grade care products"
+        ]
+      }
+    }
+  },
+    "standardsPage": {
+    "eyebrow": "Hygiene Standards · Equipment · Discretion",
+    "title": "Precision built on five-star hospitality protocols",
+    "subtitle": "Every private estate, holiday residence, and catering event follows the same rigorous quality control — from steam sanitisation to strict NDA confidentiality.",
+    "sliderTitle": "Before & after transformation",
+    "sliderSubtitle": "Drag the handle to compare the initial state with our handover standard. Ready for authentic client realization photos.",
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "sliderAria": "Before and after realization comparison",
+    "pillars": {
+      "hospitality": {
+        "index": "01",
+        "title": "Five-Star Hotel Protocol (H15 Marriott)",
+        "description": "Procedures refined in luxury hospitality: crisp linen presentation, wardrobe alignment, and final room inspection before guest arrival."
+      },
+      "karcher": {
+        "index": "02",
+        "title": "Kärcher Steam Sanitisation",
+        "description": "High-temperature steam deep cleaning for beds, upholstery, glass, and delicate wood surfaces — chemical-light and safe for families."
+      },
+      "nda": {
+        "index": "03",
+        "title": "Strict Discretion (NDA) & Billing",
+        "description": "Complete confidentiality for HNWI households, trusted key-holding, formal invoicing, and on-site card terminal payments."
+      }
+    },
+    "ctaTitle": "Need a tailored inspection checklist for your property?",
+    "ctaButton": "Book a confidential consultation"
+  },
+    "aboutPage": {
+    "eyebrow": "About · International Background",
+    "title": "Over a decade of five-star standards across Europe",
+    "subtitle": "Combining luxury hotel discipline with a personal approach to private estates, holiday residences, and private catering across Poland, France, and Monaco.",
+    "timelineTitle": "International experience",
+    "timeline": [
+      {
+        "period": "2026",
+        "role": "Housekeeping & Luxury Hospitality",
+        "place": "H15 Luxury Collection – Marriott · Kraków",
+        "description": "Delivering five-star housekeeping, hygiene, and room presentation standards in a prestigious luxury hotel environment."
+      },
+      {
+        "period": "2019–2026",
+        "role": "House Manager",
+        "place": "Poland · London · Nice",
+        "description": "Managing daily household operations, wardrobe architecture, decluttering, and property maintenance coordination."
+      },
+      {
+        "period": "2024–2025",
+        "role": "Hospitality & Housekeeping",
+        "place": "Le Pastoral · Nice, France",
+        "description": "Supporting daily hospitality procedures and maintaining a welcoming, spotless environment for international guests."
+      },
+      {
+        "period": "2014–2024",
+        "role": "Private Property & Holiday Rental Management",
+        "place": "Nice · Sardinia · London (Airbnb & Booking.com)",
+        "description": "End-to-end apartment turnovers, linen care, car interior detailing, and wood and glass surface maintenance."
+      },
+      {
+        "period": "2019–2024",
+        "role": "Post-Construction Deep Cleaning",
+        "place": "London, United Kingdom",
+        "description": "After-builders deep cleaning, dust extraction, and preparing newly renovated properties for handover."
+      }
+    ],
+    "credentialsTitle": "Operational credentials",
+    "credentials": [
+      { "label": "Languages", "value": "Polish · English" },
+      { "label": "Mobility", "value": "Driving Licence A, B1, B" },
+      { "label": "Equipment", "value": "Specialist Kärcher steam-cleaning systems" },
+      { "label": "Billing", "value": "Invoicing · On-site card terminal" },
+      { "label": "Discretion", "value": "Strict NDA workflow for HNWI clients" }
+    ],
+    "ctaTitle": "Looking for a trusted partner for your estate or private event?",
+    "ctaButton": "Get in touch"
+  }
+}
